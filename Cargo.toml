@@ -3,6 +3,7 @@ name = "mqtt-kafka-ingress"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.85"
+license = "MIT"
 description = "An MQTT 3.1.1 front door that writes each publish to Kafka and acknowledges it only once Kafka has it"
 
 [dependencies]

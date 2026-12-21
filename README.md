@@ -102,3 +102,7 @@ Not measured: many connections (here one client did all the publishing), TLS, Ka
 - TLS on MQTT, and SASL/TLS to Kafka (librdkafka is built without OpenSSL here). Put a TLS-terminating proxy in front for now.
 - Topic ACLs per user (a gateway may publish only to its own `gateways/<user>/...`).
 - Sessions: `clean_session=0` is accepted, but nothing is kept between connections (there's nothing to deliver), and the QoS 2 resend check is per connection. Wills and the retain flag are ignored.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
