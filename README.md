@@ -6,6 +6,8 @@ It is not a broker: nothing can subscribe. It's the ingest end of an MQTT → Ka
 
 Built for [nestjs-mongodb-sensor-lab](https://github.com/dzulfikar08/nestjs-mongodb-sensor-lab), my sensor lab. There, gateways publish to Mosquitto, and a Node bridge forwards to Kafka, holding each MQTT ack until Kafka has the telegram. Mosquitto's in-flight window then limits the whole path: at 3,000 telegrams/s, the median latency was 1.35 s with its default of 20 unacknowledged messages per client, and 98 ms with 1,000. This replaces both pieces. A personal project, not production software.
 
+Why it was needed, and how MQTT, RabbitMQ and Kafka compare in front of the same ingest code, is on my blog: [Three front doors: MQTT, RabbitMQ and Kafka](https://dzulfikar.com/articles/sensor-lab-three-front-doors/).
+
 ## How a publish is handled
 
 ```
